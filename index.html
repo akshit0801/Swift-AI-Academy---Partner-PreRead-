@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swift Partner Pre-read</title>
+<meta name="claude:search" content="A two-page interactive pre-read for channel partners who sell to schools, introducing Swift AI Academy for Schools and its skills space for Grades 1 to 10. Page one sizes the market, shows the future-of-jobs problem, why future skills answer it, the modular offer and a partner earnings calculator; page two covers sessions, CBSE curriculum mapping, playable missions, the CBSE selling window and the set-up timeline. Deep dives open side panels; a closing button opens a confirmation pop-up. Reads like a printed A4 sell sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a partner sell sheet, business first, product second
+   IDEA two printed A4 pages of a premium partner brief, with fold-out deep dives
+   PICTURE page 1: the problem-to-scale flow; page 2: the selling window timeline to the CBSE deadline
+   COLOUR Swift AI Academy system: white paper, royal blue #416BED, navy #101A4F, amber from the logo, lavender and mint tints
+   TYPE Poppins 400-800 (the Swift deck face)
+   LAYOUT two 794px sheets on a desk; below 860px each sheet becomes one fluid column; deep dives slide in from the right */
+:root{color-scheme:light dark;--desk:light-dark(#E9EDF6,#0B1030);--deskInk:light-dark(#4C4F5B,#C9D0EA);
+--blue:#416BED;--blueD:#2F55D4;--navy:#101A4F;--ink:#111827;--mu:#4C4F5B;--dim:#6B7080;--line:#E3E6EE;--line2:#EEF0F5;
+--lav:#E4E8F9;--lavD:#5F72C9;--mint:#DDFBF9;--mint2:#BAF8F3;--teal:#1F6F6A;--amber:#F3AC35;--amberS:#FDF1DC;--amberD:#8A5200;--fd:'Poppins','Segoe UI',Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--desk);color:var(--ink);font:13.5px/1.5 var(--fd);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{text-wrap:balance;color:var(--navy)}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:8px max(16px,3vw);background:light-dark(rgba(255,255,255,.92),rgba(12,17,50,.92));backdrop-filter:blur(8px);border-bottom:1px solid light-dark(#DCE1EE,#1F2756)}
+.bar img{height:30px;width:auto;flex:none}
+.bar b{font-size:13px;color:light-dark(var(--navy),#fff);white-space:nowrap}
+.chips{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;border:1px solid light-dark(#D5DBEE,#2A3470);background:light-dark(#fff,#141B4A);color:light-dark(var(--navy),#E4E8F9);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:500;min-height:34px}
+.chips button:hover{border-color:var(--blue);color:light-dark(var(--blue),#fff)}
+.chips span{flex:none;font-size:12.5px;color:var(--deskInk);align-self:center;padding-right:2px}
+.desk{display:flex;flex-direction:column;align-items:center;gap:28px;padding:28px 0 56px}
+.sheet{color-scheme:light;position:relative;width:794px;min-height:1123px;background:#F7F8FD;color:var(--ink);box-shadow:0 1px 2px rgba(16,26,79,.06),0 14px 40px rgba(16,26,79,.12);padding:18px 40px 14px;overflow:hidden;display:flex;flex-direction:column}
+.sheet::before{content:"";position:absolute;left:0;top:0;width:170px;height:120px;background:var(--lav);clip-path:polygon(0 0,100% 0,0 100%);z-index:0}
+.sheet::after{content:"";position:absolute;left:0;top:0;width:90px;height:64px;background:var(--mint2);clip-path:polygon(0 0,100% 0,0 100%);z-index:0}
+.sheet>*{position:relative;z-index:1}
+.mark{position:absolute!important;right:-46px;bottom:-40px;width:300px;opacity:.05;z-index:0!important;pointer-events:none}
+.kick{font-size:12.5px;font-weight:600;color:var(--lavD);margin:6px 0 1px}
+h2{font-size:15.5px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+.box{background:#fff;border:1px solid #DFE4F3;border-radius:12px;padding:0 12px 8px;margin-top:6px;box-shadow:0 1px 2px rgba(16,26,79,.04)}
+.bh{display:flex;align-items:center;gap:9px;margin:0 -12px 7px;padding:3px 12px;background:#F4F6FD;border-bottom:1px solid #E6EAF6;border-radius:12px 12px 0 0;flex-wrap:wrap}
+.bh .lbl{flex:none;font-size:11px;font-weight:700;color:#fff;background:var(--blue);border-radius:6px;padding:2px 8px;line-height:1.5}
+.bh h2{flex:1 1 auto;font-size:14.5px}
+.bh .dd-link{margin-left:auto}
+.dd-link{border:0;background:none;padding:2px 0;color:var(--blue);font-weight:600;font-size:12.5px;white-space:nowrap}
+.dd-link::after{content:" \2192"}
+.dd-link:hover{color:var(--blueD);text-decoration:underline}
+.foot{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;font-size:11.5px;color:var(--dim);border-top:1px solid var(--line2)}
+.foot button{border:0;background:none;color:var(--blue);font-size:11.5px;padding:0;font-weight:600}
+.est{font-size:11.5px;font-weight:600;color:var(--amberD);margin-left:3px;letter-spacing:0}
+@page{size:A4;margin:0}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}body{background:#fff}.bar,.scrim,.dd,.modal{display:none!important}.desk{display:block;padding:0}.sheet{box-shadow:none;width:210mm;height:297mm;min-height:0;margin:0;break-after:page}}
+@media (max-width:860px){.desk{padding:16px 0 40px;gap:18px}.sheet{width:calc(100% - 24px);min-height:0;padding:24px 18px 20px}.kick{margin-top:16px}}
+@media (max-width:600px){.bar b{display:none}.chips span{display:none}.bh h2{flex-basis:100%}.bh .dd-link{margin-left:0}}
+</style>
+
+<header class="bar">
+  <img src="img/swift-mark.png" alt="Swift AI Academy">
+  <b>Partner pre-read</b>
+  <nav class="chips" aria-label="Deep dives">
+    <span>Deep dives:</span>
+    <button data-dd="market">Market size</button>
+    <button data-dd="economics">Your economics</button>
+    <button data-dd="compare">Versus a typical lab</button>
+    <button data-dd="space">The space</button>
+    <button data-dd="missions">Missions</button>
+    <button data-dd="cbse-fit">Curriculum fit</button>
+    <button data-dd="mandate">The mandate</button>
+    <button data-dd="launch">Launch and roles</button>
+    <button data-dd="sources">Sources</button>
+  </nav>
+</header>
+
+<main class="desk">
+
+<!-- ================= PAGE 1 ================= -->
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:start}
+.logo{height:58px;width:auto}
+h1{font-size:30px;line-height:1.05;letter-spacing:-.02em;font-weight:800}
+.mkt{display:inline-flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap;margin-top:5px;background:#fff;border:1px solid #DFE4F3;border-radius:10px;padding:2px 12px 3px}
+.mkt b{font-size:24px;line-height:1.1;color:var(--blue);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.mkt span{font-size:14px;color:var(--mu)}
+.mkt span strong{color:var(--navy)}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;position:relative}
+.fc{position:relative;border:0;text-align:left;border-radius:10px;padding:7px 11px 8px;font-family:inherit;background:var(--lav);display:flex;flex-direction:column;gap:3px;font-size:12px;line-height:1.35;color:var(--mu)}
+.fc:not(:last-child)::after{content:"";position:absolute;right:-12px;top:50%;width:10px;height:14px;margin-top:-7px;background:var(--navy);clip-path:polygon(0 0,100% 50%,0 100%);opacity:.55}
+.fc small{font-size:11.5px;font-weight:600;color:var(--lavD)}
+.fc .big{font-size:21px;font-weight:800;color:var(--navy);line-height:1.1;letter-spacing:-.02em;white-space:nowrap}
+.fc:nth-child(2){background:#D8DEF7}
+.fc:nth-child(3){background:var(--navy);color:#C9D2F5}.fc:nth-child(3) small{color:#AEB9E8}.fc:nth-child(3) .big{color:#fff}
+.fc:nth-child(4){background:var(--amberS);color:#5A3A00}.fc:nth-child(4) small{color:var(--amberD)}.fc:nth-child(4) .big{color:#5A3A00}
+button.fc{cursor:pointer}
+button.fc:hover{outline:2px solid var(--blue)}
+.jb{display:grid;gap:2px;margin:2px 0 1px}
+.jb div{display:grid;grid-template-columns:minmax(0,1fr) 58px;gap:6px;align-items:center;font-size:11.5px;font-weight:600;color:var(--navy)}
+.jb i{display:block;height:9px;border-radius:4px;width:var(--w);background:var(--c)}
+.ans{display:grid;gap:6px}
+.chain{display:grid;grid-template-columns:minmax(0,.82fr) 12px minmax(0,1.18fr);gap:10px;align-items:center;padding:0 0 6px;border-bottom:1px dashed #E1E6F4}
+.chain h3{font-size:11.5px;font-weight:600;color:var(--lavD);margin-bottom:3px}
+.tags{display:flex;flex-wrap:wrap;gap:3px}
+.tags span{font-size:11px;line-height:1.5;border-radius:999px;padding:1px 7px;background:#fff;border:1px solid var(--line);color:var(--navy);white-space:nowrap}
+.tags.sk span{background:var(--navy);border-color:var(--navy);color:#fff}
+.chain .arr{width:12px;height:16px;background:var(--blue);clip-path:polygon(0 0,100% 50%,0 100%)}
+.chain p{grid-column:1/-1;font-size:11.5px;color:var(--mu);margin-top:1px}
+.worry{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.worry div{font-size:12px;color:var(--mu);line-height:1.38;padding-left:10px;border-left:3px solid var(--mint2)}
+.worry div:first-child{border-left-color:var(--amber)}
+.worry b{color:var(--navy);display:block;font-size:12.5px}
+.mx{width:100%;border-collapse:collapse;font-size:12.5px;line-height:1.35}
+.mx th{text-align:left;font-size:12px;font-weight:600;color:var(--dim);padding:0 8px 4px;border-bottom:1px solid var(--line)}
+.mx th:first-child{padding-left:0}
+.mx th:last-child{color:var(--blue)}
+.mx td{padding:2px 8px;border-bottom:1px solid var(--line2);vertical-align:top}
+.mx td:first-child{font-weight:600;color:var(--navy);width:29%;padding-left:0}
+.mx td:nth-child(2){color:var(--mu);width:29%}
+.mx td:last-child{background:#F4F6FE;color:var(--ink)}
+.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mod{position:relative;border:1px solid var(--line);border-radius:10px;padding:6px 11px 7px;font-size:12px;color:var(--mu);line-height:1.35;background:#fff}
+.mod b{display:block;color:var(--navy);font-size:13px}
+.mod em{font-style:normal;display:block;font-size:11px;font-weight:600;color:var(--lavD)}
+.mod.full{border-color:var(--blue);background:#F4F6FE}
+.mod.full em{color:var(--blue)}
+.biz{display:grid;gap:8px;margin-top:7px}
+.why{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 16px}
+.why li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:7px;align-items:center;font-size:12px;color:var(--mu);line-height:1.35}
+.why li svg{width:20px;height:20px}
+.why b{color:var(--navy);font-size:12.5px;margin-right:4px}
+.calc{background:var(--navy);color:#fff;border-radius:12px;padding:8px 16px 7px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.35fr);gap:4px 18px;align-items:end}
+
+.rng{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 10px;font-size:12px;color:#C9D2F5}
+.rng output{color:#fff;font-weight:700;font-size:13px;white-space:nowrap;text-align:right}
+.rng input{grid-column:1/-1;width:100%;height:22px;margin:0;-webkit-appearance:none;appearance:none;background:transparent}
+.rng input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--amber) var(--p,50%),#2C3880 var(--p,50%))}
+.rng input::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--amber) var(--p,50%),#2C3880 var(--p,50%))}
+.rng input::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--amber);margin-top:-7px}
+.rng input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--amber)}
+.res{grid-column:4;grid-row:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;border-left:1px solid #2C3880;padding-left:16px;align-self:stretch;align-content:center}
+.res div{font-size:11.5px;color:#C9D2F5;line-height:1.3}
+.res b{display:block;font-size:21px;line-height:1.15;color:#fff;letter-spacing:-.02em;white-space:nowrap}
+.res div:first-child b{color:var(--amber)}
+.calc .fine{grid-column:1/-1;font-size:11.5px;color:#AEB7E3;line-height:1.35;border-top:1px solid #2C3880;padding-top:5px}
+.calc .fine b{color:#fff}
+.gets{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:14px;align-items:center}
+.pic{position:relative;border-radius:10px;overflow:hidden;background:var(--lav);aspect-ratio:794/332}
+.pic img{display:block;width:100%;height:100%;object-fit:cover}
+.pic .tap{position:absolute;right:6px;bottom:6px;font-size:11px;font-weight:600;color:#fff;background:rgba(16,26,79,.72);border-radius:6px;padding:1px 7px;pointer-events:none}
+.hs{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;border:2px solid #fff;background:var(--blue);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;box-shadow:0 2px 8px rgba(16,26,79,.35);padding:0;transition:transform .15s}
+.hs.on{background:var(--amber);color:var(--navy);transform:scale(1.15)}
+.cap{margin-top:5px;font-size:11.5px;color:var(--mu);line-height:1.38;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cap b{color:var(--navy)}
+.offer{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px;align-content:start}
+.offer li{font-size:11.5px;color:var(--mu);line-height:1.35;padding-left:9px;border-left:3px solid var(--lav)}
+.offer li:nth-child(even){border-left-color:var(--mint2)}
+.offer b{color:var(--navy);font-size:12px;margin-right:4px}
+.only{margin-top:7px;font-size:11.5px;color:var(--ink);background:var(--amberS);border-radius:8px;padding:5px 10px;line-height:1.38}
+.only b{color:#5A3A00}
+@media (max-width:700px){.why{grid-template-columns:1fr}.calc{grid-template-columns:1fr;gap:6px}.calc h3{grid-column:auto}.res{grid-column:auto;grid-row:auto;border-left:0;padding-left:0;border-top:1px solid #2C3880;padding-top:8px}.worry{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.fc:nth-child(2)::after{display:none}.ans,.biz,.gets{grid-template-columns:1fr}.mods{grid-template-columns:1fr}.offer{grid-template-columns:1fr}.logo{height:50px}h1{font-size:26px}}
+@media (max-width:600px){.mx thead{display:none}.mx tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}.mx td{border:0;width:auto!important;padding:2px 0}.mx td:nth-child(2)::before{content:"Today: ";font-weight:600}.mx td:last-child{padding:6px 8px;border-radius:6px;margin-top:4px}.chain{grid-template-columns:1fr}.chain .arr{transform:rotate(90deg);justify-self:center}}
+</style>
+
+<article class="sheet" id="p1" aria-label="Page 1: the market and the business case">
+  <img class="mark" src="img/swift-mark.png" alt="">
+  <div class="top">
+    <div>
+      <p class="kick">Partner pre-read · For channel partners who sell to schools</p>
+      <h1>Swift AI Academy for Schools</h1>
+      <p class="mkt"><b>₹4,500 cr+ a year</b><span><strong>up for grabs</strong> in CBSE schools alone<span class="est">est.</span> <button class="dd-link" data-dd="market">How we size it</button></span></p>
+    </div>
+    <img class="logo" src="img/swift-logo.png" alt="Swift AI Academy logo">
+  </div>
+
+  <section class="box">
+    <div class="bh"><span class="lbl">The problem</span><h2>Jobs nobody can name, and every school must act</h2></div>
+    <div class="flow">
+      <div class="fc"><small>The child</small><span class="big">~2040</span>When today's Class 1 child starts work.</div>
+      <div class="fc"><small>Jobs by 2030</small><div class="jb"><div><i style="--w:100%;--c:var(--blue)"></i>170M new</div><div><i style="--w:54%;--c:#8F9BC9"></i>92M gone</div></div>39% of skills change.</div>
+      <button class="fc" data-dd="mandate"><small>The mandate</small><span class="big">32,000+</span>CBSE schools need a CSL by 22 Aug 2027.</button>
+      <button class="fc" data-dd="market"><small>The gap</small><span class="big">20,000+<span class="est">est.</span></span>still have no working skills space.</button>
+    </div>
+  </section>
+
+  <section class="box">
+    <div class="bh"><span class="lbl">The answer</span><h2>Future skills that work in any job, built through composite missions</h2></div>
+    <div class="ans">
+      <div class="chain">
+        <div><h3>Domains change: the carrier</h3><div class="tags"><span>AI &amp; data</span><span>Robotics</span><span>Electronics</span><span>Design</span><span>Entrepreneurship</span><span>Structures</span></div></div>
+        <i class="arr"></i>
+        <div><h3>Skills stay, on each child's Skills Passport</h3><div class="tags sk"><span>Reasoning</span><span>Computational thinking</span><span>Judgment</span><span>Empathy</span><span>Communication</span><span>Self-direction</span><span>+2 more</span></div></div>
+      </div>
+      <div class="worry">
+        <div><b>Parents ask: will my child be ready?</b>Skills that travel to any job, with proof on the Passport.</div>
+        <div><b>Schools ask: how do we meet CBSE and stand out?</b>One programme for CSL, CT &amp; AI and Kaushal Bodh.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="box">
+    <div class="bh"><span class="lbl">Why schools need it</span><h2>CBSE wants a running programme, not a room of kits</h2><button class="dd-link" data-dd="compare">Compare</button></div>
+    <table class="mx">
+      <thead><tr><th>CBSE asks for</th><th>Where schools get stuck</th><th>Swift AI Academy brings</th></tr></thead>
+      <tbody>
+        <tr><td>An equipped skills room</td><td>₹3–6L upfront, often more</td><td>Space, devices and kits, set up for them</td></tr>
+        <tr><td>110 skill hours + CT &amp; AI hours</td><td>No year plan, no lab time</td><td>A full year of missions, Classes 1 to 10</td></tr>
+        <tr><td>Teachers trained for skills</td><td>Specialists are scarce</td><td>Swiftee guides every child; teachers trained</td></tr>
+        <tr><td>Proof: portfolio, viva</td><td>Photos and attendance</td><td>Skills Passport per child, school dashboard</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="box">
+    <div class="bh"><span class="lbl">Why it sells fast</span><h2>A module for every budget, and fees that repeat</h2><button class="dd-link" data-dd="economics">Your economics</button></div>
+    <div class="mods">
+      <div class="mod"><em>Module 1 · on school devices</em><b>Digital missions</b>Missions, Swiftee, Passport</div>
+      <div class="mod"><em>Module 2 · add hands-on</em><b>Kit-based missions</b>Team builds, kits and refills</div>
+      <div class="mod full"><em>Full offer · space + programme</em><b>Complete space</b>Space, devices, every mission</div>
+    </div>
+    <div class="biz">
+      <ul class="why">
+        <li><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="#E4E8F9"/><path d="M13 7v6l4 2.5" stroke="#416BED" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg><div><b>Deadline demand:</b>all CBSE schools, by Aug 2027</div></li>
+        <li><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="#FDF1DC"/><path d="M8 14l3.5 3.5L18.5 9" stroke="#8A5200" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>No-capex option:</b>we can fund the space</div></li>
+        <li><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="#DDFBF9"/><path d="M8.5 15.5a5 5 0 1 0 1-6.5M8 7v3h3" stroke="#1F6F6A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Repeat revenue:</b>3-year terms, paid quarterly</div></li>
+        <li><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="#E4E8F9"/><path d="M7 17h12M9 17V11l4-3 4 3v6" stroke="#101A4F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>We deliver:</b>set-up, training and support</div></li>
+      </ul>
+      <div class="calc" id="calc">
+        <label class="rng" for="cS">Schools<output id="oS"></output><input id="cS" type="range" min="1" max="50" step="1" value="10"></label>
+        <label class="rng" for="cN">Students each<output id="oN"></output><input id="cN" type="range" min="300" max="1500" step="50" value="750"></label>
+        <label class="rng" for="cF">Fee / student<output id="oF"></output><input id="cF" type="range" min="3000" max="4000" step="100" value="3500"></label>
+        <div class="res"><div><b id="rY">₹2.63 cr</b>your schools bill a year</div><div><b id="r3">₹7.88 cr</b>over 3 years</div></div>
+        <p class="fine">Each 1% margin is <b id="r1">₹2.63L</b> a year. Classes 1–10, full-programme fee, excl. GST; illustrative.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="box">
+    <div class="bh"><span class="lbl">What a school gets</span><h2>A skills space no one else offers in full</h2><button class="dd-link" data-dd="space">The space</button></div>
+    <div class="gets">
+      <div>
+        <div class="pic" id="pic"><img src="img/room-4.jpg" alt="Design render of a Swift AI Academy skills space with a Mission Control wall, build tables, solo tablet stations and a teaching screen"><span class="tap">Tap the numbers</span></div>
+        <p class="cap" id="cap"></p>
+      </div>
+      <div>
+        <ul class="offer">
+          <li><b>The space:</b>20 tablets, screen, build tables</li>
+          <li><b>Missions and kits:</b>a year per grade; 260 kits</li>
+          <li><b>Swiftee:</b>an AI companion for every child</li>
+          <li><b>Skills Passport:</b>per child, plus a dashboard</li>
+          <li><b>Training:</b>teachers, plus an account manager</li>
+          <li><b>Support:</b>repairs within SLA; kit tickets</li>
+        </ul>
+      </div>
+    </div>
+    <p class="only"><b>Nobody else bundles all six:</b> of 13 providers reviewed, only Swift runs the space and shows parents the learning.</p>
+  </section>
+
+  <div class="foot"><span>Swift AI Academy for Schools · Partner pre-read · December 2026</span><span><button data-dd="sources">Sources</button> · 1 / 2</span></div>
+</article>
+
+<!-- ================= PAGE 2 ================= -->
+<style>
+.top2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start}
+.top2 .logo{height:46px}
+.h1b{font-size:23px;line-height:1.15;letter-spacing:-.02em;font-weight:700;margin-top:2px}
+.cyc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.st{padding:8px 16px 8px 22px;background:var(--lav);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%,12px 50%);font-size:12px;color:var(--mu);line-height:1.3}
+.st:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%);padding-left:12px}
+.st:nth-child(2){background:#D8DEF7}.st:nth-child(3){background:var(--mint)}.st:nth-child(4){background:var(--mint2)}
+.st b{display:block;color:var(--navy);font-size:13px}
+.split{font-size:12px;color:var(--mu);margin-top:5px}
+.split b{color:var(--navy)}
+.map{width:100%;border-collapse:collapse;font-size:12.5px;line-height:1.35}
+.map th{text-align:left;font-size:12px;font-weight:600;color:var(--dim);padding:0 8px 4px;border-bottom:1px solid var(--line)}
+.map th:first-child{padding-left:0}
+.map td{padding:3px 8px;border-bottom:1px solid var(--line2);vertical-align:middle;color:var(--mu)}
+.map td:first-child{font-weight:700;color:var(--navy);padding-left:0;white-space:nowrap;width:17%}
+.map td:nth-child(2){width:38%}
+.map td:last-child{text-align:right;width:1%}
+.pill{font-size:11.5px;font-weight:600;border-radius:999px;padding:1px 9px;white-space:nowrap;display:inline-block}
+.p-ok{background:#DDF3E8;color:#17663F}.p-part{background:var(--amberS);color:var(--amberD)}.p-map{background:var(--lav);color:var(--navy)}
+.skl{font-size:12px;color:var(--mu);margin-top:5px}
+.skl b{color:var(--navy)}
+.games{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.games .gk{border:0;background:none;padding:0;text-align:left;font-family:inherit}
+.games a,.games .gk{display:block;text-decoration:none;color:var(--navy);font-size:12px;font-weight:600;line-height:1.3}
+.games img{display:block;width:100%;aspect-ratio:2.3/1;object-fit:cover;border-radius:8px;margin-bottom:4px;border:1px solid var(--line)}
+.games a:hover img,.games .gk:hover img{border-color:var(--blue)}
+.games small{display:block;font-weight:400;color:var(--dim);font-size:11.5px}
+.win h2 span{color:var(--blue)}
+.win .lbl{background:var(--navy)}
+.tl{position:relative;height:112px;margin-top:4px}
+.tl .track{position:absolute;left:0;right:0;top:50px;height:8px;border-radius:4px;background:var(--lav)}
+.tl .done{position:absolute;left:0;top:50px;height:8px;border-radius:4px 0 0 4px;background:#AEB9E8}
+.tl .window{position:absolute;top:40px;height:28px;border-radius:7px;background:var(--blue);display:grid;place-items:center;color:#fff;font-weight:700;font-size:12.5px;line-height:1.1;white-space:nowrap;box-shadow:0 6px 16px rgba(65,107,237,.3)}
+.tl .window::before{content:'';position:absolute;left:-1px;top:-6px;bottom:-6px;width:2px;background:var(--navy)}
+.ev{position:absolute;width:190px;font-size:12px;line-height:1.3;color:var(--mu)}
+.ev b{display:block;color:var(--navy);font-size:12.5px}
+.ev i{position:absolute;width:2px;background:#AEB9E8}
+.ev.up{bottom:calc(112px - 36px)}.ev.up i{top:100%;height:14px}
+.ev.dn{top:76px}.ev.dn i{bottom:100%;height:18px}
+.ev.al-l{transform:translateX(-1px)}.ev.al-l i{left:0}
+.ev.al-c{transform:translateX(-50%);text-align:center}.ev.al-c i{left:50%}
+.ev.al-r{transform:translateX(-100%);text-align:right}.ev.al-r i{right:0}
+.ev.key b{color:var(--blue)}.ev.key i{background:var(--blue)}
+.tlist{display:none;list-style:none;margin:8px 0 0;padding:0 0 0 14px;border-left:3px solid var(--lav)}
+.tlist li{position:relative;padding:5px 0 7px;font-size:13px;color:var(--mu)}
+.tlist li::before{content:"";position:absolute;left:-20px;top:11px;width:9px;height:9px;border-radius:50%;background:#AEB9E8}
+.tlist li.key::before{background:var(--blue)}
+.tlist b{color:var(--navy);display:block}
+.dec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px 16px;padding-top:6px;border-top:1px solid var(--line)}
+.dec div{font-size:12px;color:var(--mu);line-height:1.35}
+.dec b{color:var(--navy);font-size:12px;margin-right:4px}
+.rail{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:4px;position:relative}
+.rail::before{content:"";position:absolute;left:6px;right:6px;top:6px;height:3px;background:var(--lav);border-radius:2px}
+.rail div{position:relative;padding-top:17px;font-size:11.5px;color:var(--mu);line-height:1.3;padding-right:2px;white-space:nowrap}
+.rail div::before{content:"";position:absolute;left:0;top:0;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+.rail div.k::before{background:var(--amber);border-color:var(--amber)}
+.rail b{display:block;color:var(--navy);font-size:12.5px}
+.phase{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr);gap:0;margin-bottom:2px;font-size:11.5px;font-weight:600}
+.phase span{padding:2px 8px;border-radius:4px;background:var(--lav);color:var(--navy);margin-right:8px}
+.phase span+span{background:var(--mint);color:var(--teal);margin-right:0}
+.roles{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mu);margin-top:7px}
+.roles b{color:var(--navy)}
+.roles i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px}
+.cta{margin:auto 0 0;padding:12px 16px 12px 18px;border-radius:12px;background:var(--blue);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+.cta h3{color:#fff;font-size:18px;line-height:1.2}
+.cta p{font-size:12.5px;color:#E4E8F9;margin-top:2px}
+.cta-btn{border:0;background:var(--amber);color:var(--navy);font-weight:700;font-size:14px;border-radius:10px;padding:12px 20px;min-height:44px;white-space:nowrap;box-shadow:0 6px 16px rgba(8,12,40,.25)}
+.cta-btn:hover{background:#FFC04F}
+.sheet .cta+.foot{margin-top:9px}
+#p2 .rail+.roles{margin-top:8px}
+#p2 .box{margin-top:6px}
+.cta{margin-top:auto}
+#p2 .box:last-of-type{margin-bottom:9px}
+@media (max-width:700px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}.dec{grid-template-columns:1fr}.rail{grid-template-columns:1fr;gap:10px}.rail::before{left:6px;right:auto;top:6px;bottom:6px;width:3px;height:auto}.rail div{padding:0 0 0 26px}.phase{display:none}.cyc{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.st,.st:first-child{clip-path:none;border-radius:8px;padding-left:12px}.cta{grid-template-columns:1fr;margin:12px 0 0;padding:14px 16px}}
+@media (max-width:640px){.tl{display:none}.tlist{display:block}.map thead{display:none}.map tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;padding:7px 0;border-bottom:1px solid var(--line2)}.map td{border:0;padding:0;width:auto!important}.map td:first-child::before{content:'Classes '}.map td:nth-child(2),.map td:nth-child(3){grid-column:1/-1}.map td:nth-child(3){color:var(--navy)}.map td:last-child{grid-row:1;grid-column:2}}
+</style>
+
+<article class="sheet" id="p2" aria-label="Page 2: how it runs and when to sell">
+  <img class="mark" src="img/swift-mark.png" alt="">
+  <div class="top2">
+    <div>
+      <p class="kick">How it runs, and when to sell</p>
+      <h2 class="h1b">One space, Classes 1 to 10, mapped to what CBSE asks</h2>
+    </div>
+    <img class="logo" src="img/swift-logo.png" alt="Swift AI Academy logo">
+  </div>
+
+  <section class="box">
+    <div class="bh"><span class="lbl">How a session runs</span><h2>Every mission follows one cycle</h2><button class="dd-link" data-dd="missions">Missions</button></div>
+    <div class="cyc">
+      <div class="st"><b>Understand</b>Meet a real problem, alone, on a tablet</div>
+      <div class="st"><b>Make</b>Build a real thing in a team of 3</div>
+      <div class="st"><b>Innovate</b>Push past the first solution</div>
+      <div class="st"><b>Reflect</b>Explain what worked; teacher leads</div>
+    </div>
+    <p class="split"><b>One class, two cohorts:</b> 15 work solo with Swiftee while 15 build in teams of 3, then they swap. Every mission leaves digital, build, reflection and teacher evidence.</p>
+  </section>
+
+  <section class="box">
+    <div class="bh"><span class="lbl">Curriculum fit</span><h2>Mapped to CBSE and the national skills curricula</h2><button class="dd-link" data-dd="cbse-fit">Full mapping</button></div>
+    <table class="map">
+      <thead><tr><th>Classes</th><th>What the curriculum asks</th><th>How Swift serves it</th><th></th></tr></thead>
+      <tbody>
+        <tr><td>1–2</td><td>Play-based learning (NCF-FS)</td><td>Play-led starter missions</td><td><span class="pill p-map">Mapped</span></td></tr>
+        <tr><td>3–5</td><td>CT &amp; AI: about 50 hours a year</td><td>CT puzzle and story missions</td><td><span class="pill p-part">Large part</span></td></tr>
+        <tr><td>6–8</td><td>CT &amp; AI (100 hrs) and Kaushal Bodh</td><td>AI, electronics, design missions</td><td><span class="pill p-part">Large part</span></td></tr>
+        <tr><td>6–10</td><td>Composite Skill Lab: 110 skill hours</td><td>The space that runs it</td><td><span class="pill p-ok">Core of CSL</span></td></tr>
+        <tr><td>9–10</td><td>CBSE skill subjects, including AI</td><td>Deeper AI, robotics missions</td><td><span class="pill p-map">Mapped</span></td></tr>
+      </tbody>
+    </table>
+    <p class="skl"><b>Also aligned with</b> NEP 2020, NCF-SE 2023 and the skills employers rank highest.</p>
+  </section>
+
+  <section class="box">
+    <div class="bh"><span class="lbl">Try it</span><h2>Play a mission before you pitch</h2><button class="dd-link" data-dd="missions">All demos</button></div>
+    <div class="games">
+      <a href="https://your-snack-brand.vercel.app/" target="_blank" rel="noopener"><img src="img/thumb-snack.jpg" alt="">Your Snack Brand<small>Entrepreneurship · solo</small></a>
+      <a href="https://launch-day-snack-brand.vercel.app/" target="_blank" rel="noopener"><img src="img/thumb-launch.jpg" alt="">Launch Day<small>Entrepreneurship · team</small></a>
+      <a href="https://savetheclothes.vercel.app" target="_blank" rel="noopener"><img src="img/thumb-clothes.jpg" alt="">Save the Clothes<small>Robotics · solo</small></a>
+      <button class="gk" data-dd="missions"><img src="img/thumb-kit.jpg" alt="">Weather Wise Bot<small>Kit mission · the team build</small></button>
+    </div>
+  </section>
+
+  <section class="box win">
+    <div class="bh"><span class="lbl">The selling window</span><h2><span id="daysLeft">257 days</span> until every CBSE school needs its CSL</h2><button class="dd-link" data-dd="mandate">The mandate, decoded</button></div>
+    <div class="tl" id="tl" aria-hidden="true"></div>
+    <ol class="tlist" id="tlist"></ol>
+    <div class="dec">
+      <div><b>Rule</b>An equipped CSL per school</div>
+      <div><b>Deadline</b>22 Aug 2027</div>
+      <div><b>Room</b>600 sq ft, or two of 400</div>
+      <div><b>Hours</b>110 a year, Classes 6–10</div>
+      <div><b>People</b>Trained skill teachers</div>
+      <div><b>Doesn't count</b>ATL or IT labs</div>
+    </div>
+  </section>
+
+  <section class="box">
+    <div class="bh"><span class="lbl">Set-up and running</span><h2>A running space in 35 days, then a full-year rhythm</h2><button class="dd-link" data-dd="launch">Launch and roles</button></div>
+    <div class="phase"><span>Set-up</span><span>Running</span></div>
+    <div class="rail">
+      <div><b>Day 0</b>Agreement</div>
+      <div><b>Day 30</b>Space ready</div>
+      <div class="k"><b>Day 35</b>First students</div>
+      <div><b>Term 1</b>Settle-in review</div>
+      <div><b>Term 2</b>Open day</div>
+      <div><b>Term 3</b>Principal review</div>
+      <div class="k"><b>Year end</b>Renewal</div>
+    </div>
+    <div class="roles"><span><i style="background:var(--amber)"></i><b>You:</b> find, demo, close, renew</span><span><i style="background:var(--blue)"></i><b>Swift:</b> set-up, training, support</span><span><i style="background:var(--teal)"></i><b>School:</b> room, Wi-Fi, timetable slots</span></div>
+  </section>
+
+  <section class="cta">
+    <div><h3>Want to explore more?</h3><p>See the space, play the missions and talk partner terms in a 30-minute walkthrough.</p></div>
+    <button class="cta-btn" id="ctaBtn">Yes, let's explore</button>
+  </section>
+  <div class="foot"><span>Prices indicative, excl. GST · "est." marks our estimates</span><span><button data-dd="sources">Sources</button> · 2 / 2</span></div>
+</article>
+</main>
+
+<!-- ================= DEEP DIVES + POPUP ================= -->
+<style>
+.scrim{position:fixed;inset:0;background:rgba(8,12,40,.45);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.scrim.on{opacity:1;pointer-events:auto}
+.dd{color-scheme:light;position:fixed;top:0;right:0;bottom:0;width:min(600px,100%);background:#fff;color:var(--ink);z-index:50;transform:translateX(102%);transition:transform .28s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(8,12,40,.25)}
+.dd.on{transform:none}
+.ddh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:18px 22px 12px;border-bottom:1px solid var(--line);background:linear-gradient(135deg,var(--lav),#fff 60%)}
+.ddh small{display:block;font-size:12px;font-weight:600;color:var(--lavD)}
+.ddh h2{font-size:21px;line-height:1.2;margin-top:2px}
+.x{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;color:var(--navy)}
+.x:hover{border-color:var(--blue)}
+.ddb{overflow-y:auto;padding:16px 22px 28px;font-size:14px;line-height:1.55;color:var(--mu)}
+.ddb h3{font-size:15px;margin:18px 0 6px}
+.ddb h3:first-child{margin-top:0}
+.ddb p{margin:0 0 8px}
+.ddb b{color:var(--navy)}
+.ddb ul{margin:0 0 8px;padding-left:18px}
+.ddb li{margin-bottom:4px}
+.kv{width:100%;border-collapse:collapse;font-size:13px;margin:4px 0 8px}
+.kv th,.kv td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line2);vertical-align:top}
+.kv th{font-weight:600;color:var(--navy);width:34%}
+.kv thead th{color:var(--dim);font-size:12px;border-bottom:1px solid var(--line);width:auto}
+.kv td.us{background:#F4F6FE;color:var(--ink)}
+.kv .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.bigs{display:flex;gap:18px;flex-wrap:wrap;margin:6px 0 10px}
+.bigs div{font-size:12.5px;line-height:1.3;max-width:15em}
+.bigs b{display:block;font-size:30px;line-height:1.1;color:var(--blue);letter-spacing:-.02em}
+.units{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;margin:8px 0 6px;max-width:420px}
+.units i{aspect-ratio:1;border-radius:3px;background:var(--blue)}
+.units i.o{background:#fff;border:1.5px solid #AEB9E8}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--blue)}
+.legend span.o::before{background:#fff;border:1.5px solid #AEB9E8}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.gal figure{flex:0 0 88%;margin:0;scroll-snap-align:start}
+.gal img{width:100%;border-radius:8px;display:block}
+.gal figcaption{font-size:12.5px;margin-top:4px}
+.galnav{display:flex;gap:8px;margin:4px 0 8px}
+.galnav button{min-width:44px;height:36px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--navy);font-weight:600}
+.dlist{list-style:none;padding:0;margin:0 0 8px}
+.dlist li{padding:8px 0;border-bottom:1px solid var(--line2)}
+.dlist a{font-weight:600}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 9px;background:var(--lav);color:var(--navy);margin:0 4px}
+.callout{background:var(--amberS);border-radius:10px;padding:10px 12px;font-size:13px;color:#5A3A00;margin:10px 0}
+.callout b{color:#5A3A00}
+.src{font-size:13px}
+.src li{margin-bottom:7px}
+.modal{position:fixed;inset:0;z-index:60;display:none;place-items:center;padding:16px;background:rgba(8,12,40,.5)}
+.modal.on{display:grid}
+.mbox{color-scheme:light;width:min(460px,100%);background:#fff;border-radius:16px;padding:22px 22px 18px;box-shadow:0 20px 60px rgba(8,12,40,.35);position:relative;animation:pop .22s ease-out}
+@keyframes pop{from{transform:translateY(10px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.mbox img{height:40px;width:auto}
+.mbox h3{font-size:20px;line-height:1.2;margin:10px 0 6px}
+.mbox p{font-size:14px;color:var(--mu);margin-bottom:10px}
+.mact{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;margin-top:6px}
+.mact button{min-height:44px;border-radius:10px;padding:10px 18px;font-weight:600;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--navy)}
+.mact .pri{background:var(--blue);border-color:var(--blue);color:#fff}
+.mact .pri:hover{background:var(--blueD)}
+.msg{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;font:14px/1.45 var(--fd);color:var(--ink);resize:vertical}
+.ok{display:flex;align-items:center;gap:8px;color:#17663F;font-weight:600;font-size:14px;margin:8px 0 4px}
+.ok i{width:24px;height:24px;border-radius:50%;background:#DDF3E8;display:grid;place-items:center;font-style:normal}
+@media (max-width:600px){.ddh{padding:14px 16px 10px}.ddb{padding:14px 16px 24px}.kv{font-size:12.5px}}
+</style>
+
+<div class="scrim" id="scrim"></div>
+<aside class="dd" id="dd" role="dialog" aria-modal="true" aria-labelledby="ddT" aria-hidden="true">
+  <div class="ddh"><div><small id="ddK">Deep dive</small><h2 id="ddT"></h2></div><button class="x" id="ddX" aria-label="Close deep dive">×</button></div>
+  <div class="ddb" id="ddB"></div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mT">
+  <div class="mbox" id="mbox"></div>
+</div>
+<template id="m-ask">
+  <img src="img/swift-logo.png" alt="Swift AI Academy logo">
+  <h3 id="mT">Explore a partnership with Swift AI Academy?</h3>
+  <p>We'll walk you through the space, the missions and partner terms in 30 minutes, and help you shortlist your first schools for the April 2027 session.</p>
+  <div class="mact"><button data-m="close">Not now</button><button class="pri" data-m="yes">Yes, I'm interested</button></div>
+</template>
+<template id="m-yes">
+  <img src="img/swift-logo.png" alt="Swift AI Academy logo">
+  <h3 id="mT">Great, you're in</h3>
+  <div class="ok"><i>✓</i>Your interest is confirmed on this page.</div>
+  <p>To book the walkthrough, send this message to the person who shared this pre-read with you:</p>
+  <textarea class="msg" id="msgT" aria-label="Message to send">Hi, I've read the Swift AI Academy for Schools partner pre-read and would like to explore a partnership. Could we set up a 30-minute walkthrough of the space, the missions and partner terms?</textarea>
+  <div class="mact"><button data-m="close">Done</button><button class="pri" data-m="copy" id="copyB">Copy message</button></div>
+</template>
+
+<template id="t-market" data-k="The market" data-t="How big is the market?">
+  <div class="bigs"><div><b>₹4,500 cr+</b>a year in fees, on our floor estimate</div><div><b>20,000+</b>CBSE schools still without a working skills space (est.)</div></div>
+  <h3>How we size it</h3>
+  <div class="scroll"><table class="kv">
+    <thead><tr><th>Case</th><th class="r">Schools</th><th class="r">Students</th><th class="r">Fee</th><th class="r">A year</th></tr></thead>
+    <tbody id="sizeT"></tbody>
+  </table></div>
+  <p>Students per school counts Classes 1–10 only. CBSE's 2026 Class 10 exam had 24.8 lakh registered students from 27,339 schools, about 90 per school per class, so 750 is cautious. The high case adds the schools that already have a lab but no programme.</p>
+  <h3>Why 20,000+ schools are still open</h3>
+  <p>CBSE has not published how many schools already have a compliant lab. Two public signals point the same way:</p>
+  <div class="scroll"><table class="kv">
+    <thead><tr><th>Signal</th><th>What it shows</th><th class="r">Ready</th></tr></thead>
+    <tr><td>One Kochi cluster, 2025-26</td><td>About 10 of 70 CBSE schools in Kochi Metro Sahodaya had opened a CSL</td><td class="r">~14%</td></tr>
+    <tr><td>AI skill module, Classes 6–8</td><td>8,834 CBSE schools offered it (Ministry of Education, Aug 2025)</td><td class="r">~28%</td></tr>
+  </table></div>
+  <p>Even if 30% of 32,000+ schools were ready, about 22,000 would still need a working space.</p>
+  <div class="units" id="units" aria-label="100 squares: 30 ready, 70 still to build"></div>
+  <div class="legend"><span>Ready (generous)</span><span class="o">Still to build or fix</span></div>
+  <h3>Beyond CBSE</h3>
+  <p>State-board and ICSE private schools also buy STEM and robotics labs, and many lack the basics: only 63.2% of private unaided schools have functional computers, and only 23% of eligible government schools have a functional ICT lab (UDISE+ 2025-26).</p>
+</template>
+
+<template id="t-economics" data-k="For partners" data-t="Your economics">
+  <h3>Three modules, one programme</h3>
+  <div class="scroll"><table class="kv">
+    <tr><th>Digital missions</th><td>Story-led missions with Swiftee, the Skills Passport and dashboard, on the school's own devices. The lowest-cost way in.</td></tr>
+    <tr><th>Kit-based missions</th><td>Hands-on team missions with curated kits, picture-led guides and yearly refills.</td></tr>
+    <tr><th>Complete space + programme</th><td>The branded space, devices, every mission, training, support and reports. Priced at ₹3,000–4,000 per student a year, excl. GST.</td></tr>
+  </table></div>
+  <p>Schools can start with one module and grow into the full space. Module pricing is set with each partner.</p>
+  <h3>No capex needed, if the school prefers</h3>
+  <ul>
+    <li><b>Funded model (optional):</b> we pay for the full space, about ₹16.85L excl. GST. The school pays a nominal amount upfront and then the per-student fee.</li>
+    <li><b>Own-hardware model:</b> schools that would rather buy the hardware, or use their own devices, can do so.</li>
+    <li><b>Billing:</b> quarterly in advance, on a three-year agreement; renewal, or renewal with a hardware and kit refresh, in year four.</li>
+  </ul>
+  <h3>Billing per school at ₹3,500 a student</h3>
+  <div class="scroll"><table class="kv" id="perSchool"><thead><tr><th>Students (Classes 1–10)</th><th class="r">A year</th><th class="r">A quarter</th><th class="r">Three years</th></tr></thead><tbody></tbody></table></div>
+  <div class="callout"><b>Why schools say yes faster:</b> they can start small, there is no large purchase to approve on the funded model, and the fee can be passed on to parents as a skills fee backed by the Skills Passport.</div>
+</template>
+
+<template id="t-compare" data-k="Positioning" data-t="Versus a typical skill-lab purchase">
+  <div class="scroll"><table class="kv">
+    <thead><tr><th></th><th>Typical CSL purchase</th><th>Swift AI Academy</th></tr></thead>
+    <tr><th>Upfront</th><td>₹1.8L–15L in three leading vendors' published packages; CBSE suggests ₹3–6L</td><td class="us">Start with a module, or choose the funded model with no capex</td></tr>
+    <tr><th>What arrives</th><td>Kits, furniture and manuals</td><td class="us">A space, a full year of missions for Classes 1–10, an AI companion and kits</td></tr>
+    <tr><th>Who teaches</th><td>A trained teacher the school must find or hire</td><td class="us">The school's own teacher, with Swiftee guiding every child</td></tr>
+    <tr><th>Proof of learning</th><td>Project photos and certificates</td><td class="us">Skills Passport per child, dashboard, termly and annual reports</td></tr>
+    <tr><th>CT &amp; AI, Kaushal Bodh</th><td>Bought or built separately</td><td class="us">Missions mapped to both</td></tr>
+    <tr><th>Upkeep</th><td>The school's problem</td><td class="us">Repair or swap within SLA, ticket-based kit replacement, yearly refills</td></tr>
+    <tr><th>Risk of an idle room</th><td>High: in Andhra Pradesh about 730 Atal Tinkering Lab rooms partly went back to being classrooms</td><td class="us">Timetabled sessions, usage tracked on the dashboard</td></tr>
+  </table></div>
+  <p>In our review of 13 skill-lab providers' advertised features, Swift AI Academy was the only one that both runs most of the space for the school and shows learning to parents through a Skills Passport and mission-aware AI.</p>
+</template>
+
+<template id="t-space" data-k="Product" data-t="The space and the full offer">
+  <div class="gal" id="gal">
+    <figure><img src="img/room-4.jpg" alt="Render: Mission Control wall"><figcaption>Mission Control: grade-wise kit bins under Learn, Build, Launch, Impact</figcaption></figure>
+    <figure><img src="img/room-1.jpg" alt="Render: build tables and kit wall"><figcaption>Build tables for teams of 3, colour-coded kit bins by grade</figcaption></figure>
+    <figure><img src="img/room-3.jpg" alt="Render: solo stations and teaching screen"><figcaption>Solo tablet stations and the teaching screen</figcaption></figure>
+    <figure><img src="img/room-2.jpg" alt="Render: skills tower"><figcaption>The skills tower, with Swiftee on top</figcaption></figure>
+  </div>
+  <div class="galnav"><button data-g="-1" aria-label="Previous picture">←</button><button data-g="1" aria-label="Next picture">→</button><span style="align-self:center;font-size:12.5px">Design renders</span></div>
+  <div class="scroll"><table class="kv">
+    <tr><th>The space</th><td>20 tablets with keyboards, headphones and device management; teaching screen; build islands, furniture and branding; kit storage and a presentation corner</td></tr>
+    <tr><th>Missions and kits</th><td>Mission platform for Classes 1–10; 260 curated kits across AI, robotics, electronics, structures, design and entrepreneurship; consumables refilled every year</td></tr>
+    <tr><th>Swiftee</th><td>An AI learning companion in every mission: hints, reasoning checks and reflection nudges, so the school's own teacher can run the space</td></tr>
+    <tr><th>Passport and reports</th><td>QR-linked Skills Passport per child, badges and certificates, school dashboard, usage report each term, impact report each year</td></tr>
+    <tr><th>Training and people</th><td>Teacher training before launch, refresher when a teacher changes, scheduler training for the point of contact, a dedicated account manager</td></tr>
+    <tr><th>Support and compliance</th><td>Device repair or swap within SLA, ticket-based kit replacement, mapped to CBSE CSL and NEP 2020, student data handled under the DPDP Act</td></tr>
+  </table></div>
+</template>
+
+<template id="t-missions" data-k="Product" data-t="Missions: skills first, domains as carriers">
+  <p>Children learn named future skills inside missions set in domains they enjoy. The domain changes; the skills grow. We assess the skill behind the build, not the build.</p>
+  <h3>Domains</h3>
+  <p>AI and data · electronics · robotics · design and innovation · entrepreneurship · structures and mechanics</p>
+  <h3>Skills we grow</h3>
+  <p>Understanding · reasoning · logical thinking · computational thinking · communication · empathy · judgment · self-direction</p>
+  <h3>One unit, start to finish: Save the Clothes</h3>
+  <div class="scroll"><table class="kv">
+    <tr><th>Understand</th><td>Solo, on a tablet: help Krish work out how to protect the clothes from sudden rain</td></tr>
+    <tr><th>Make</th><td>In a team of 3: build the Weather Wise Bot, a rain sensor, microcontroller and servo that respond automatically when rain starts</td></tr>
+    <tr><th>Innovate</th><td>Change one thing (sensitivity, warning buzzer, LEDs) and test again</td></tr>
+    <tr><th>Reflect</th><td>Explain what worked and why; the teacher leads the circle and confirms the skills shown</td></tr>
+  </table></div>
+  <h3>Try it yourself</h3>
+  <ul class="dlist">
+    <li><a href="https://your-snack-brand.vercel.app/" target="_blank" rel="noopener">Your Snack Brand</a><span class="tag">Solo</span>Entrepreneurship: create your own snack brand</li>
+    <li><a href="https://launch-day-snack-brand.vercel.app/" target="_blank" rel="noopener">Launch Day: Your Snack Brand</a><span class="tag">Team</span>Take the brand to market together</li>
+    <li><a href="https://savetheclothes.vercel.app" target="_blank" rel="noopener">Save the Clothes</a><span class="tag">Solo</span>Robotics: the digital half of the Weather Wise Bot unit</li>
+    <li><a href="https://swift-ai-mission-deepfake-solo-grad.vercel.app/" target="_blank" rel="noopener">Deepfake Detective</a><span class="tag">Sample</span>AI and data: spot what's fake and why</li>
+    <li><a href="https://skai-admin-teacher-app.vercel.app/admin/students" target="_blank" rel="noopener">School admin and teacher app</a><span class="tag">Demo</span>Cohorts, timetables, missions, live sessions, skill dashboard, tickets</li>
+  </ul>
+</template>
+
+<template id="t-cbse-fit" data-k="Compliance" data-t="Curriculum fit, class by class">
+  <div class="scroll"><table class="kv">
+    <thead><tr><th>Classes</th><th>What is asked</th><th>How Swift serves it</th></tr></thead>
+    <tr><th>1–2</th><td>NCF foundational stage: learning through play, activity and stories</td><td>Play-led missions that start the skills habit</td></tr>
+    <tr><th>3–5</th><td>CBSE CT &amp; AI: about 50 hours a year, CT woven into maths and other subjects</td><td>CT puzzle and story missions</td></tr>
+    <tr><th>6–8</th><td>CT &amp; AI: 100 hours a year (40 CT, 20 AI, 40 projects); Kaushal Bodh skill projects</td><td>AI missions per class with ethics built in; machines and materials projects; Passport as portfolio</td></tr>
+    <tr><th>6–10</th><td>Composite Skill Lab: equipped room, 110 skill hours a year</td><td>The space, timetable and missions that keep the lab running</td></tr>
+    <tr><th>9–10</th><td>CBSE skill subjects, including AI</td><td>Deeper AI, robotics and enterprise missions alongside the subject</td></tr>
+  </table></div>
+  <h3>Measured coverage today, Classes 3–8</h3>
+  <ul>
+    <li><b>CT &amp; AI:</b> 3 of 4 thinking strands, 15 of 24 AI outcomes in Classes 6–8, AI ethics and game-based learning covered; more hours in the next content update.</li>
+    <li><b>Kaushal Bodh:</b> the machines and materials project and the portfolio are covered; viva and observation partly; the NCERT activity book and the life-forms project stay school-led.</li>
+  </ul>
+  <div class="callout"><b>How to say it to a school:</b> Swift AI Academy is the engine of your Composite Skill Lab and covers a large part of CT &amp; AI and Kaushal Bodh in the same space and timetable.</div>
+</template>
+
+<template id="t-mandate" data-k="Why now" data-t="The CBSE mandate, decoded">
+  <div class="bigs"><div><b id="ddDays">257</b>days until existing schools must have a lab</div><div><b>32,000+</b>CBSE-affiliated schools</div></div>
+  <div class="scroll"><table class="kv">
+    <tr><th>The rule</th><td>Circular Skill-75/2024 (23 Aug 2024): every CBSE-affiliated school must set up a Composite Skill Lab "with all necessary equipments and machinery".</td></tr>
+    <tr><th>Deadline</th><td>Existing schools: within three years, by <b>22 August 2027</b>, restated by Circular Skill-13/2026 (20 Mar 2026). Schools seeking fresh affiliation: before approval.</td></tr>
+    <tr><th>Room</th><td>One room of at least 600 sq ft for Classes 6–12, or two of 400 sq ft (6–10 and 11–12).</td></tr>
+    <tr><th>Cost</th><td>CBSE's guidelines suggest about <b>₹3–6 lakh</b>, depending on subjects, room size and furniture.</td></tr>
+    <tr><th>Hours</th><td><b>110 hours</b> of skill education a year for Classes 6–10.</td></tr>
+    <tr><th>People</th><td>Teachers must be identified or hired for skill education and trained in pedagogy and practical work.</td></tr>
+    <tr><th>What does not count</th><td>An Atal Tinkering Lab, an IT lab, a home science lab or any single-sector lab built with government or CBSE funds cannot be converted into the CSL.</td></tr>
+  </table></div>
+  <h3>Two more asks landing at the same time</h3>
+  <ul>
+    <li><b>Kaushal Bodh, Classes 6–8.</b> Skill education with NCERT's Kaushal Bodh activity books is compulsory; CBSE ran capacity-building programmes for it through 2026.</li>
+    <li><b>CT &amp; AI, Classes 3–8, from 2026-27.</b> Launched 1 April 2026: about 50 hours a year in Classes 3–5 and 100 hours in Classes 6–8.</li>
+  </ul>
+  <div class="callout"><b>For your sales calendar:</b> the 2027-28 session starts in April 2027, the last full session before the deadline. Schools that want a running space in time decide in the next few months.</div>
+</template>
+
+<template id="t-launch" data-k="Operations" data-t="Launch plan and who does what">
+  <h3>From agreement to first students</h3>
+  <div class="scroll"><table class="kv">
+    <tr><th>Day 0</th><td>Agreement signed; site inspection</td></tr>
+    <tr><th>Days 1–30</th><td>Room handed over; furniture and branding; devices and kits shipped; platform activated; teachers trained; timetable set</td></tr>
+    <tr><th>Day 30</th><td>Space ready to launch, with in-person launch support</td></tr>
+    <tr><th>Day 35</th><td>First students walk in</td></tr>
+  </table></div>
+  <h3>Through the year</h3>
+  <div class="scroll"><table class="kv">
+    <tr><th>Term 1</th><td>Settle-in review in weeks 4–6</td></tr>
+    <tr><th>Term 2</th><td>Student showcase and parent open day</td></tr>
+    <tr><th>Term 3</th><td>Principal review: renewal intent, consumables refill</td></tr>
+    <tr><th>Year end</th><td>Impact review and renewal</td></tr>
+  </table></div>
+  <h3>Roles</h3>
+  <div class="scroll"><table class="kv">
+    <thead><tr><th>You, the partner</th><th>Swift AI Academy</th><th>The school</th></tr></thead>
+    <tr><td>Find and qualify schools; run demos; close; own the relationship and renewals</td><td>Site check, set-up, devices and kits, platform, teacher training, account manager, support, data and reports</td><td>A room, Wi-Fi, a point of contact (not a teacher), timetable slots, the student list, teachers for training</td></tr>
+  </table></div>
+  <p>Digital-only and kit-only modules skip the room set-up and can start sooner. Ideal rhythm: one period a week for each section of each class.</p>
+</template>
+
+<template id="t-sources" data-k="Reference" data-t="Sources and notes">
+  <ol class="src">
+    <li>World Economic Forum, <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/" target="_blank" rel="noopener">Future of Jobs Report 2025</a>: 170M jobs created and 92M displaced by 2030; 39% of core skills to change; top skills employers rank.</li>
+    <li>CBSE <a href="https://cbseacademic.nic.in/web_material/Circulars/2024/75_Circular_2024.pdf" target="_blank" rel="noopener">Circular Skill-75/2024</a> (23 Aug 2024) and <a href="https://www.cbseacademic.nic.in/web_material/Circulars/2026/13_Circular_2026.pdf" target="_blank" rel="noopener">Circular Skill-13/2026</a> (20 Mar 2026): CSL mandate, room size, deadline.</li>
+    <li>CBSE <a href="https://skilleducation.cbseit.in/web_material/handbooks_manuals/2026-2027/comp_skill_lab.pdf" target="_blank" rel="noopener">Guidelines for setting up Composite Skill Labs</a> (2026-27): ₹3–6 lakh estimate, 110 hours, teachers, labs that cannot be converted.</li>
+    <li>CBSE <a href="https://cbseacademic.nic.in/web_material/CurriculumMain27/CTAI_Pri_2026-27.pdf" target="_blank" rel="noopener">CT &amp; AI curriculum, Classes 3–8</a>; <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247963" target="_blank" rel="noopener">PIB launch</a>, 1 Apr 2026; hour split as reported by <a href="https://www.newsbytesapp.com/news/career/cbse-introduces-ncert-approved-curriculum-for-classes-3-8-ai-in-focus/story" target="_blank" rel="noopener">NewsBytes</a>.</li>
+    <li>CBSE school count: <a href="https://rsdebate.nic.in/bitstream/123456789/752865/1/PQ_266_18122024_U2573_p95_p100.pdf" target="_blank" rel="noopener">Rajya Sabha answer</a> (30,415 on 13 Dec 2024); 32,653 in the SARAS directory as cited in March 2026; 32,900+ at the CT &amp; AI launch per NewsBytes.</li>
+    <li>Students per school: <a href="https://school.careers360.com/articles/how-many-students-appeared-cbse-10th-exam-2026" target="_blank" rel="noopener">Careers360</a>, CBSE Class 10 2026: 24,83,479 registered students, 27,339 schools.</li>
+    <li>Kaushal Bodh in Classes 6–8: <a href="https://cbseacademic.nic.in/web_material/Notifications/2026/126_Notification_2026.pdf" target="_blank" rel="noopener">CBSE Notification 126/2026</a>; <a href="https://www.pw.live/news/cbse-skill-education-compulsory-middle-school-classes-6-8" target="_blank" rel="noopener">PW News</a>, Nov 2025.</li>
+    <li>AI skill module in 8,834 schools (Classes 6–8): <a href="https://news.careers360.com/18839-cbse-schools-offer-artificial-intelligence-as-a-skill-subject-from-class-6-nep-2020-recommendations-education-ministry/amp" target="_blank" rel="noopener">Careers360</a>, Aug 2025, from a Ministry of Education reply in Lok Sabha.</li>
+    <li>Kochi Metro Sahodaya CSL uptake: ETEducation, 2025, <a href="https://ashamodernschool.in/cbse-schools-build-skill-labs-to-spark-experiential-learning-eteducation/" target="_blank" rel="noopener">as republished</a>.</li>
+    <li>Andhra Pradesh ATL rooms: <a href="https://thehansindia.com/news/cities/vijayawada/schools-in-ap-fail-to-make-use-of-atal-tinkering-labs-784250" target="_blank" rel="noopener">The Hans India</a>, 2023. UDISE+ 2025-26 ICT figures: <a href="https://educationforallinindia.com/the-digital-divide-in-indian-schools-what-udise-2025-26-reveals-about-ict-infrastructure/" target="_blank" rel="noopener">Education for All in India</a>.</li>
+    <li>Vendor package prices and the 13-provider review: Swift AI Academy competitor comparison (internal, 2026), from providers' published packages, excl. GST.</li>
+    <li>Modules, pricing, investment per space, offer and launch plan: Swift AI Academy material (internal, Nov–Dec 2026). Prices are indicative and exclude GST.</li>
+  </ol>
+  <p><b>Estimates.</b> "₹4,500 cr+" is 20,000 schools × 750 students × ₹3,000. "20,000+ est." applies a generous 30% readiness rate to 32,000+ schools. Calculator billings are schools × students × fee, before GST.</p>
+</template>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const today=new Date(); today.setHours(0,0,0,0);
+const deadline=new Date(2027,7,22);
+const days=Math.max(0,Math.round((deadline-today)/864e5));
+$('#daysLeft').textContent=days.toLocaleString('en-IN')+(days===1?' day':' days');
+const inr=v=>v>=1e7?'₹'+(v/1e7).toLocaleString('en-IN',{maximumFractionDigits:2,minimumFractionDigits:v>=1e9?0:2})+' cr':'₹'+(v/1e5).toFixed(v>=1e6?1:2)+'L';
+
+/* timeline */
+const start=new Date(2024,6,1), end=new Date(2027,9,1), span=end-start;
+const pct=d=>Math.min(100,Math.max(0,(d-start)/span*100));
+const ev=[
+ {d:new Date(2024,7,23),t:'Aug 2024 · Mandate',s:'CBSE Circular Skill-75/2024',p:'up',a:'l'},
+ {d:new Date(2025,3,1),t:'2025-26 · Kaushal Bodh',s:'Compulsory in Classes 6–8',p:'dn',a:'c'},
+ {d:new Date(2026,3,1),t:'Spring 2026 · CT & AI',s:'CSL deadline restated',p:'up',a:'c'},
+ {d:new Date(2027,3,1),t:'Apr 2027 · New session',s:'The last before the deadline',p:'dn',a:'c',k:1},
+ {d:deadline,t:'22 Aug 2027 · Deadline',s:'Existing schools must comply',p:'up',a:'r',k:1}
+];
+const tx=pct(today), dx=pct(deadline);
+$('#tl').innerHTML=`<div class="track"></div><div class="done" style="width:${tx}%"></div>`+
+ `<div class="window" style="left:${tx}%;width:${dx-tx}%">Today: ${days} days</div>`+
+ ev.map(e=>`<div class="ev ${e.p} al-${e.a}${e.k?' key':''}" style="left:${pct(e.d)}%"><b>${e.t}</b>${e.s}<i></i></div>`).join('');
+const tl=[...ev.slice(0,3),{d:today,t:'Today',s:days+' days left to sell into the deadline',k:1},...ev.slice(3)];
+$('#tlist').innerHTML=tl.map(e=>`<li class="${e.k?'key':''}"><b>${e.t}</b>${e.s}</li>`).join('');
+
+/* calculator */
+const cS=$('#cS'),cN=$('#cN'),cF=$('#cF');
+const paint=i=>i.style.setProperty('--p',((i.value-i.min)/(i.max-i.min)*100)+'%');
+const calc=()=>{
+  const s=+cS.value,n=+cN.value,f=+cF.value,y=s*n*f;
+  $('#oS').textContent=s;
+  $('#oN').textContent=n.toLocaleString('en-IN');
+  $('#oF').textContent='₹'+f.toLocaleString('en-IN');
+  $('#rY').textContent=inr(y);$('#r3').textContent=inr(y*3);$('#r1').textContent=inr(y/100);
+  [cS,cN,cF].forEach(paint);
+};
+[cS,cN,cF].forEach(i=>i.addEventListener('input',calc));
+calc();
+
+/* room hotspots */
+const hs=[
+ {x:52,y:30,t:'Mission Control',s:'kits by grade, colour-coded'},
+ {x:13,y:30,t:'Skills tower',s:'with Swiftee on top'},
+ {x:17,y:63,t:'Solo stations',s:'a tablet per child'},
+ {x:47,y:80,t:'Build tables',s:'teams of 3, with kits'},
+ {x:88,y:34,t:'Teaching screen',s:'reflection, showcases'}
+];
+const pic=$('#pic'),cap=$('#cap');
+pic.insertAdjacentHTML('beforeend',hs.map((h,i)=>`<button class="hs" style="left:${h.x}%;top:${h.y}%" data-h="${i}" aria-label="${h.t}">${i+1}</button>`).join(''));
+const showH=i=>{$$('.hs',pic).forEach((b,j)=>b.classList.toggle('on',j===i));cap.innerHTML=`<b>${i+1}. ${hs[i].t}:</b> ${hs[i].s}`;};
+pic.addEventListener('click',e=>{const b=e.target.closest('.hs');if(b)showH(+b.dataset.h);});
+showH(0);
+
+/* deep dives */
+const dd=$('#dd'),scrim=$('#scrim'),body=$('#ddB');
+let last=null;
+const init={
+  mandate:()=>{$('#ddDays').textContent=days;},
+  market:()=>{
+    $('#units').innerHTML=Array.from({length:100},(_,i)=>`<i class="${i<30?'':'o'}"></i>`).join('');
+    $('#sizeT').innerHTML=[['Floor',20000,750,3000],['Mid',20000,900,3500],['High',32000,900,4000]].map(r=>`<tr><td>${r[0]}</td><td class="r">${r[1].toLocaleString('en-IN')}</td><td class="r">${r[2]}</td><td class="r">₹${r[3].toLocaleString('en-IN')}</td><td class="r"><b>${inr(r[1]*r[2]*r[3])}</b></td></tr>`).join('');
+  },
+  economics:()=>{$('#perSchool tbody').innerHTML=[500,750,1000,1200].map(n=>{const y=n*3500;return `<tr><td>${n.toLocaleString('en-IN')}</td><td class="r">${inr(y)}</td><td class="r">${inr(y/4)}</td><td class="r">${inr(y*3)}</td></tr>`;}).join('');},
+  space:()=>{const g=$('#gal');$$('.galnav button',body).forEach(b=>b.addEventListener('click',()=>g.scrollBy({left:+b.dataset.g*g.clientWidth*.9,behavior:'smooth'})));}
+};
+const open=id=>{
+  const t=$('#t-'+id); if(!t) return;
+  if(!dd.classList.contains('on')) last=document.activeElement;
+  $('#ddK').textContent=t.dataset.k; $('#ddT').textContent=t.dataset.t;
+  body.innerHTML=''; body.appendChild(t.content.cloneNode(true)); body.scrollTop=0;
+  init[id]&&init[id]();
+  dd.classList.add('on'); scrim.classList.add('on'); dd.setAttribute('aria-hidden','false');
+  $('#ddX').focus({preventScroll:true});
+};
+const close=()=>{
+  dd.classList.remove('on'); scrim.classList.remove('on'); dd.setAttribute('aria-hidden','true');
+  if(last&&last.focus) last.focus({preventScroll:true});
+};
+const go=id=>{ if(location.hash!=='#'+id) location.hash=id; else open(id); };
+document.addEventListener('click',e=>{const b=e.target.closest('[data-dd]'); if(b){e.preventDefault(); go(b.dataset.dd);} });
+const shut=()=>{ if(location.hash) location.hash=''; close(); };
+$('#ddX').addEventListener('click',shut); scrim.addEventListener('click',shut);
+const route=()=>{const id=location.hash.slice(1); if(id&&$('#t-'+id)) open(id); else close();};
+window.addEventListener('hashchange',route); route();
+
+/* explore popup */
+const modal=$('#modal'),mbox=$('#mbox'),ctaBtn=$('#ctaBtn');
+const showM=k=>{mbox.innerHTML='';mbox.appendChild($('#m-'+k).content.cloneNode(true));modal.classList.add('on');const f=mbox.querySelector('.pri');f&&f.focus({preventScroll:true});};
+const hideM=()=>{modal.classList.remove('on');ctaBtn.focus({preventScroll:true});};
+ctaBtn.addEventListener('click',()=>showM('ask'));
+modal.addEventListener('click',e=>{
+  if(e.target===modal) return hideM();
+  const b=e.target.closest('[data-m]'); if(!b) return;
+  const m=b.dataset.m;
+  if(m==='close') hideM();
+  else if(m==='yes'){showM('yes');ctaBtn.textContent='Interest confirmed ✓';}
+  else if(m==='copy'){
+    const t=$('#msgT'),done=()=>{b.textContent='Copied';setTimeout(()=>{b.textContent='Copy message';},1800);};
+    try{navigator.clipboard.writeText(t.value).then(done,()=>{t.select();b.textContent='Selected: press Ctrl+C';});}catch(err){t.select();b.textContent='Selected: press Ctrl+C';}
+  }
+});
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape') return;
+  if(modal.classList.contains('on')) hideM();
+  else if(dd.classList.contains('on')) shut();
+});
+}
+</script>
+</body>
+</html>
